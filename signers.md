@@ -17,10 +17,12 @@
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [GitSync.md](https://gitsync.md/): .md, git
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [Habitat](https://habitat.network): atproto
 - [Health.md](https://healthmd.app/): .md, .yaml, mcp
 - [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
+- [JSON Views](https://json-views.com/): .json, mcp
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
 - [Lichen](https://lichen.wiki/): .md, atproto
 - [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
@@ -46,17 +48,20 @@
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SageOx](https://sageox.ai/): .md, .json, .jsonl, .vtt, git, mcp
+- [Sifa ID](https://sifa.id/): atproto
 - [SilverBullet](https://silverbullet.md/): .md
 - [solstone](https://solstone.app/): .md, .json, .jsonl, .flac, .m4a, .mp4, .webm, mcp
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
 - [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
 - [Symbiont](https://symbiont.dev): .symbi, .md, .toml, .json, .jsonl, .yaml, mcp, oats
+- [Synth Patch Source](https://source.synthpatch.io/): .json, .svg
 - [Treeline](https://treeline.world/): atproto, .gpx
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, git
 - [Vox.md](https://vox.isolated.tech/): .md, .yaml
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
+- [Worlds](https://docs.wazoo.dev/projects/worlds): .ttl, .jsonld, .nq, .md, sparql
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
 - [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
